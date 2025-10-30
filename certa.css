@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+}
+.content-main{
+    width: 61.77%;
+    float: left;
+    background-color: #d1e7dd;
+
+}
+.content-sidebar{
+    width: 33.54%;
+    float: right;
+    background-color: #f8d7da;
+}

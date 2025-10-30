@@ -1,0 +1,21 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 960px;
+    margin: 0 auto;
+    background-color: #ff0000;
+}
+.content-main{
+    width: 593px;
+    float: left;
+    background-color: #00ff00;
+}
+.content-sidebar{
+    width: 322px;
+    float: right;
+    background-color: #0000ff;
+}

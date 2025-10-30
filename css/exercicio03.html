@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio03</title>
+    <style>
+        .oculto{
+            display: none;
+        }
+        .visivel{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <button id="btnMostrar">Mostrar Mensagem</button>
+
+    <div class="oculto" id="toast">
+        <h1>Mensagem</h1>
+    </div>
+
+    <script>
+        const btn = document.getElementById('btnMostrar');
+        const mensagem = document.getElementById('toast');
+
+        btn.addEventListener('click', abrirMensagem);
+
+        function abrirMensagem(){
+            mensagem.classList.toggle('oculto');
+            mensagem.classList.toggle('visivel');
+        }
+    </script>
+</body>
+</html>
